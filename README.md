@@ -1,2 +1,5 @@
-# harish-s
-Digital visiting card — Harish S [cb:20ef5037-cd8a-435e-9e83-7f80751b2553]
+# Harish S — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/harish-s/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
